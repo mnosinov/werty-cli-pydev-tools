@@ -1,0 +1,9 @@
+[[plugin.deps]]
+use = "yazi-rs/plugins:full-border"
+rev = "8fcb469"
+hash = "17ebde15c4349f90aedbc45984b98db2"
+
+[[flavor.deps]]
+use = "dangooddd/kanagawa"
+rev = "cd5d437"
+hash = "aef55ec001a4bed3321a1d944cc85dcc"

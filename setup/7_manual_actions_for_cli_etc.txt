@@ -22,3 +22,10 @@ function y() {
 	fi
 	rm -f -- "$tmp"
 }
+
+
+3. enable zoxide ("z" command - jump to frequently used directories)
+
+add the next line at the bottom of your .zshrc (for .bashrc use "bash" instead of "zsh"):
+
+command -v zoxide >/dev/null && eval "$(zoxide init zsh)"

@@ -68,7 +68,7 @@ sudo apt install konsole
 	```
 - install bat. use it instead of cat.
 	```sh
-	sudo apt install cat
+	sudo apt install bat
     batcat somefile
 	```
 - install git.
